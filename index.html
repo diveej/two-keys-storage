@@ -1,0 +1,316 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="build" content="bff33195e03d"><title>Two Keys Storage</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e8622a'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='3'%3E%3Ccircle cx='10' cy='16' r='5'/%3E%3Cpath d='M15 16h12M22 16v5M27 16v5'/%3E%3C/g%3E%3C/svg%3E"><style>:root{--ff:"Avenir Next","Segoe UI",Roboto,system-ui,sans-serif;--ink:#22262b;--dim:#555b63;--door:#e8622a;--door2:#c9501f;--blue:#4f7fb5;--pale:#9dbbd9;--yel:#ffd23f;--red:#b3261e;--grn:#1d6f4a}
+*{box-sizing:border-box}body{margin:0;background:#ddd8cf;color:var(--ink);font:400 17px/1.5 var(--ff)}button,input,select{font:inherit}
+.tk-head{background:repeating-linear-gradient(#e8622a 0 15px,#d9531e 15px 17px,#f0713b 17px 18px);color:#fff;padding:20px 24px 0}.tk-logo{max-width:1080px;margin:0 auto;display:flex;gap:14px;align-items:center;font-size:29px;font-weight:800}.tk-logo svg{width:64px;background:var(--ink);border-radius:8px;padding:7px}
+nav{max-width:1080px;margin:16px auto 0;display:flex;gap:6px;flex-wrap:wrap}nav button{border:0;border-radius:9px 9px 0 0;padding:10px 16px;background:#22262bcc;color:#fff;font-weight:650;cursor:pointer}nav button i{font-style:normal;color:var(--yel);margin-right:8px}nav .is-on{background:#ddd8cf;color:var(--ink)}nav .is-on i{color:var(--door2)}
+main{max-width:1080px;margin:0 auto;padding:24px}.tk-card{background:#fff;border-radius:12px;padding:22px 28px;margin-bottom:20px}h2{font-size:26px;line-height:1.2;margin:0 0 12px}h3{font-size:19px;margin:20px 0 8px}p{margin:0 0 12px}.tk-letter{border-left:10px solid var(--yel)}.tk-letter p,.tk-rules{max-width:760px}.tk-rules li{margin:6px 0}.tk-sign{font-weight:700}
+.tk-towns{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tk-town{background:#f3f0ea;border-radius:10px;padding:14px 16px}.tk-town h3{margin:0;font-size:22px}.tk-addr,.tk-small,.tk-leg{font-size:15px;color:var(--dim)}.tk-each b{font-size:24px}.tk-two{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}.tk-three{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}
+.tk-f{max-width:440px}.tk-f label{display:block;font-weight:650;margin-bottom:4px}.tk-in{display:flex;gap:8px}input,select{width:100%;min-width:0;padding:10px 12px;border:2px solid #9a968e;border-radius:8px;background:#fff;color:var(--ink)}input:focus,select:focus,button:focus-visible{outline:3px solid #2b6cb0;outline-offset:1px}input.is-ok{border-color:var(--grn);background:#eef7f1}
+main button,footer button{border:0;border-radius:8px;background:var(--ink);color:#fff;padding:10px 16px;font-weight:650;cursor:pointer}main button:hover{background:#3a4048}.tk-big{background:var(--door2)!important;font-size:19px;padding:13px 22px}.tk-pick{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.tk-pick button{background:#fff;color:var(--ink);border:2px solid var(--ink)}.tk-pick button:hover{background:#f3f0ea}.tk-pick .is-on{background:var(--ink);color:#fff}.tk-pick .is-ok{background:var(--grn);border-color:var(--grn);color:#fff}
+.tk-msg{min-height:22px;font-size:15.5px;margin:5px 0 10px}.tk-msg.good{color:var(--grn)}.tk-msg.bad{color:var(--red);font-weight:600}.tk-need{background:#fff6d6;border-radius:10px;padding:14px 18px;font-weight:600}.tk-first{margin-bottom:20px}.tk-need button{margin-left:8px;padding:6px 12px}.tk-back{background:#f3f0ea;border-radius:10px;padding:12px 18px;margin-bottom:14px}.tk-back p{margin:0;font-weight:650}.tk-back .tk-rules{margin:4px 0 0;padding-left:22px;max-width:none}.tk-wide{max-width:none}.tk-q .tk-rules{margin:0 0 12px;padding-left:22px}blockquote{margin:14px 0 0;background:#f3f0ea;border-left:8px solid var(--blue);border-radius:8px;padding:12px 16px}
+.tk-t{border-collapse:collapse;width:100%;font-size:16px;margin-bottom:18px}.tk-t th,.tk-t td{text-align:left;padding:9px 12px;border-bottom:1px solid #d5d0c6;vertical-align:top}.tk-t td:nth-child(2){font-weight:700;white-space:nowrap}.tk-you td{background:#e4edf7;font-weight:700}.tk-split{display:grid;grid-template-columns:330px 1fr;gap:28px;align-items:center}.tk-map{width:100%;border-radius:8px}
+.tk-bar{margin:16px 0}.tk-bar h4{margin:0 0 4px;font-size:18px}.tk-bar p{margin:5px 0 0}.tk-track{position:relative;height:42px;background:#ece8e1;border-radius:6px}.tk-track i{position:absolute;top:0;bottom:0;animation:grow .7s ease-out}.open{background:var(--blue)}.plan{background:repeating-linear-gradient(45deg,#9dbbd9 0 8px,#86a9cd 8px 16px)}.mine{background:var(--yel)}.tk-line{position:absolute;top:-6px;bottom:-6px;width:5px;margin-left:-2px;background:var(--red)}@keyframes grow{from{transform:scaleX(0);transform-origin:left}}
+.tk-leg span{display:inline-block;width:18px;height:14px;margin:0 6px 0 14px;vertical-align:-2px}.tk-leg span:first-child{margin-left:0}.tk-leg .lim{width:5px;height:18px;background:var(--red);vertical-align:-4px}canvas{width:100%;height:auto;display:block;border-radius:8px;border:1px solid #cfcabf;margin-bottom:12px}.tk-q{border-left:10px solid var(--door)}.tk-ask{font-size:22px;font-weight:650;max-width:820px}
+footer{max-width:1080px;margin:0 auto;padding:0 24px 32px;color:var(--dim);font-size:15px}footer button{background:none;color:var(--dim);text-decoration:underline;padding:4px}
+@media(max-width:860px){.tk-towns,.tk-two,.tk-three,.tk-split{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.tk-track i{animation:none}}
+</style></head><body><div id="app"></div><noscript>This page needs JavaScript. Turn it on in your browser and reload the page.</noscript><script>
+(function (root) {
+  const PER = 8, MIN = 25000, MAX = 40000, RENT = 90, M2 = 10.76, ROUND = 50;
+  const TOWNS = { tc: 'Traverse City', k: 'Kerman', n: 'Newman', b: 'Buellton' };
+  
+  const num = (s) => { const t = String(s == null ? '' : s).trim().replace(/^[-−–]\s*/, '-').replace(/\$|,|\s*(sq\.?\s*ft\.?|square feet|feet|miles?|people|m2|m²)\s*$/gi, '').trim(); return /^-?\d+(\.\d+)?$/.test(t) ? parseFloat(t) : NaN; };
+  const fmt = (n) => (n < 0 ? '−' : '') + Math.abs(Math.round(n)).toLocaleString('en-US');
+  const near = (a, b, pct, abs) => Math.abs(a - b) <= Math.max(Math.abs(b) * pct, abs || 0);
+  const NOTNUM = 'Type one number, like 12,500.';
+
+  
+  function check(kind, raw, K, st, tries) {
+    const v = num(raw), no = (m) => ({ ok: false, v, msg: m }), yes = (m) => ({ ok: true, v, msg: m || '' });
+    if (!isFinite(v)) return no(NOTNUM);
+    
+    const room = (v, w, t, plan) => { const list = ['the people', t === 'k' ? 'the six roofs' : 'the storage open today', plan ? 'the planned storage' : ''].filter(Boolean), names = list.length > 2 ? `${list[0]}, ${list[1]} and ${list[2]}` : list.join(' and ');
+      return near(v, w, 0, ROUND) ? yes(Math.abs(v - w) >= 1 ? `With the numbers on this page, it comes to ${fmt(w)}.` : '') : near(v, w, 0.02, 1000) ? no(`Almost. Your Sheet and this page don't have the same numbers. Make ${names} the same in both, then check again.`) : null; };
+    const inR = (r) => v >= r[0] && v <= r[1];
+    if (kind === 'practice') {
+      if (inR(K.practice.ok)) { const d = Math.abs(v - K.practice.real); return yes(`The for-sale ad for this building says ${fmt(K.practice.real)} square feet. You measured it from space, and you were off by ${fmt(d)}.`); }
+      if (v < 1000) return no('That looks like square meters. Add the two areas in square meters, multiply by 10.76, then multiply by 0.9 for the roof edges.');
+      if (v > K.practice.ok[1] && v < 9400) return no('Those are the two roofs. Now take 10 percent off for the edges: multiply by 0.9.');
+      return no('High Lake has two roofs. Check that both cards say Area, then add them, times 10.76, times 0.9.');
+    }
+    if (kind.startsWith('people.')) {
+      const t = kind.slice(7), p = K.people[t];
+      if (inR(p.ok)) return yes();
+      if (Math.abs(v - p.old) < 60) return no('That is the count from 2010. Use the line above it, Total population.');
+      return no('Check the circle tool: the radius box says 3, the first number from City Hall is in Latitude, and the second one is in Longitude.');
+    }
+    if (kind.startsWith('places.')) {
+      const p = K.places[kind.slice(7)];
+      return p.includes(v) ? yes(kind === 'places.n' && v === 2 ? 'One of them is a single building beside a hardware store. Owen left it out, and his notes in Measure say why.' : '') : no('Skip anything marked Sponsored, and anything more than 3 miles from City Hall. Then count the pins again.');
+    }
+    if (kind === 'six') {
+      if (inR(K.six.ok)) return yes();
+      if (v < 4000) return no('That looks like square meters. Add the six areas in square meters, multiply by 10.76, then multiply by 0.9 for the roof edges.');
+      if (v > K.six.ok[1] && v < 33000) return no('Did you take 10 percent off for the roof edges? Multiply by 0.9.');
+      if (v >= 40000 && v < 52000) return no("That looks like the whole place. Type only the six blue roofs here. The page adds Owen's four gray buildings.");
+      if (v > 10000 && v < 17500) return no('There are six blue roofs, in two rows of three. Did you draw all six?');
+      return no('Check your list: six roofs, each one says Area, and none is on it twice.');
+    }
+    if (kind === 'per.k' || kind === 'per.n') {
+      const t = kind.slice(4), w = open(K, st, t) / st.people[t];
+      return near(v, w, 0, 0.11) ? yes() : no('Storage open today, divided by the people. Check that row in your Sheet.');
+    }
+    if (kind === 'room.k' || kind === 'room.n') {
+      const t = kind.slice(5), w = st.people[t] * PER - open(K, st, t);
+      return room(v, w, t, 0) || no('The people times 8, minus the storage open today. Check that row in your Sheet.');
+    }
+    if (kind === 'plan.k') {
+      if (inR(K.plan.k.ok)) return yes();
+      if (inR(K.plan.k.trap)) return no(['Not yet. Put your map beside the site plan, and match the buildings one by one.', 'Not yet. Find the date on the first page of the paper. Then find the date at the bottom of your satellite picture. No date there? Move the pointer over the roofs and zoom in or out. Still none? Compare where the buildings stand.'][tries] || 'Some buildings the paper calls planned are already standing, and you drew them. Count only the ones that are not there yet.');
+      if (near(v, 14000, 0.01)) return no('Those three buildings are one phase. Are they still only on paper? Put your map beside the site plan, and look for them.');
+      if (v < 1000) return no('That is a count of buildings. Work out the square feet: multiply the two sizes written on each building, then add them up.');
+      if (near(v, 86000, 0.03) || near(v, 32086, 0.005)) return no('That is storage people can rent today. Look for buildings that are not built yet.');
+      return no('Not yet. The site plan is on page 14. Every building has two sizes on it. Multiply them, then add up the buildings that are not built yet.');
+    }
+    if (kind === 'plan.n') {
+      if (inR(K.plan.n.ok)) return yes();
+      if (near(v, K.plan.n.both, 0.01)) return no('That includes the part people can rent today. Type only the new part.');
+      if (near(v, K.open.n, 0.01)) return no('That is the part people can rent today. Look for what it wants to add.');
+      return no('Not yet. Look for the sentence that says how many square feet the owner wants to add.');
+    }
+    if (kind === 'after.k' || kind === 'after.n') {
+      const t = kind.slice(6), w = after(K, st, t);
+      return room(v, w, t, 1) || no('The room left today, minus the planned storage. Check that row in your Sheet.');
+    }
+    return no('');
+  }
+  
+  const good = (st, id) => !!st.ok[id] && st.raw[id] === st.good[id];
+  const DEP = { people: (t) => t === 'b' ? [] : ['per.' + t, 'room.' + t, 'after.' + t], six: () => ['per.k', 'room.k', 'after.k'], plan: (t) => ['after.' + t] };
+  
+  function enter(K, st, id, raw) {
+    const r = check(id, raw, K, st, st.tries[id] || 0), [a, t] = id.split('.'); st.raw[id] = raw; st.ok[id] = r.ok; st.redo[id] = 0;
+    if (r.ok) { st.good[id] = raw; if (a === 'people' || a === 'places' || a === 'plan') st[a][t] = r.v; if (id === 'six') st.six = r.v; } else if (isFinite(r.v)) st.tries[id] = (st.tries[id] || 0) + 1;
+    if (DEP[a]) DEP[a](t).forEach((x) => { if (!st.ok[x] && !st.redo[x]) return; const again = r.ok && check(x, st.good[x], K, st, 0).ok; st.ok[x] = again; st.redo[x] = again ? 0 : 1; if (again) st.raw[x] = st.good[x]; });
+    if (a !== 'practice') { st.sent = false; st.d.done = false; }
+    return r;
+  }
+  
+  const ON = { 2: ['people.k', 'places.k', 'people.n', 'places.n', 'people.b', 'places.b'], 3: ['six', 'per.k', 'per.n', 'room.k', 'room.n'], 4: ['plan.k', 'plan.n', 'after.k', 'after.n'] };
+  const WHAT = { people: 'people within 3 miles', places: 'storage places', per: 'square feet for each person', room: 'room left today', plan: 'planned storage', after: 'room left before our building' };
+  const label = (id) => { const [a, t] = id.split('.'); return id === 'six' ? 'the six blue roofs' : `${TOWNS[t]}, ${WHAT[a]}`; };
+  
+  function gate(st, tab) { for (let n = 2; n < tab; n++) { const ids = ON[n].filter((id) => !good(st, id)); if (ids.length || (n === 2 && !st.drop)) return { tab: n, ids, fresh: !ids.length || ids.some((id) => !(id in st.good)) }; } return null; }
+  const open = (K, st, t) => t === 'n' ? K.open.n : K.open.kmini + K.open.gray + st.six;
+  const after = (K, st, t) => st.people[t] * PER - open(K, st, t) - st.plan[t];
+
+  
+  const left = (K, st, t, size) => after(K, st, t) - size;
+  
+  const flips = (K, st, t, size) => ({ limit: (open(K, st, t) + st.plan[t] + size) / st.people[t], people: (open(K, st, t) + st.plan[t] + size) / PER, planned: st.people[t] * PER - open(K, st, t) - size, open: st.people[t] * PER - st.plan[t] - size });
+  
+  const NEAR0 = 500, sq = (n) => `${fmt(n)} square ${Math.round(n) === 1 ? 'foot' : 'feet'}`;
+  const row11 = (K, st, t, size, kind, v) => (kind === 'people' ? v : st.people[t]) * (kind === 'limit' ? v : PER) - (kind === 'open' ? v : open(K, st, t)) - (kind === 'planned' ? v : st.plan[t]) - size;
+  
+  function edge(K, st, d) {
+    const size = num(d.size), left = Math.round(row11(K, st, d.town, size, d.flip, num(d.flipAt))), x = flips(K, st, d.town, size)[d.flip];
+    const at = d.flip === 'limit' ? (Math.ceil(x * 100 - 1e-6) / 100).toFixed(2) : fmt(d.flip === 'people' ? Math.ceil(x - 1e-6) : Math.floor(x + 1e-6));
+    return { left, at, says: left > 0 ? `we still have ${sq(left)} left` : left < 0 ? `our building is ${sq(-left)} too big` : 'our building fits exactly' };
+  }
+  const NOIDEA = /\b(idk|dunno|(don['’]?t|do not) know|no idea|no clue|not sure|whatever|n\/a)\b/i;
+  const CHECKABLE = /\d|people|storage|pric|rent|limit|plan|buil[dt]|city|vote|room|open|clos|cancel|cost|town|pay|permit|phase|bank|full|empty|place|store|says|kerman|newman/i;
+  const TIME = /\d|\b(days?|weeks?|months?|years?|spring|summer|fall|autumn|winter|january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sept?|oct|nov|dec|after|when|once|next|every)\b/i;
+  
+  const highRent = (d) => num(d.rent) > num(d.price) * 1.2;
+  
+  function decide(K, st, d) {
+    const e = {}, name = String(d.name || '').trim(), size = num(d.size), rent = num(d.rent), miles = num(d.miles), build = d.town === 'k' || d.town === 'n', words = (s) => String(s || '').trim();
+    if (!/^[\p{L}][\p{L} .'’-]+$/u.test(name)) e.name = 'Type your first name.';
+    if (!build && d.town !== 'none') e.town = 'Pick one.';
+    if (build) {
+      if (!isFinite(size)) e.size = NOTNUM; else if (size < MIN || size > MAX) e.size = `Ray and Tess build between ${fmt(MIN)} and ${fmt(MAX)} square feet.`;
+      if (!Object.keys(e).length && Math.round(left(K, st, d.town, size)) < 0) return { errors: {}, ok: false, trial: true };
+      if (!isFinite(rent)) e.rent = 'Type a monthly rent, like 100.'; else if (rent < RENT) e.rent = `Under $${RENT} a month they lose money. Change the rent, or tell them not to build.`; else if (rent > 260) e.rent = 'No place near these towns asks that much for a 10-by-10. Look at your three prices again.';
+      if (!d.flip) e.flip = 'Pick a number.'; else if (!isFinite(num(d.flipAt))) e.flipAt = NOTNUM;
+      else if (!e.size) {
+        const v = num(d.flipAt), r = row11(K, st, d.town, size, d.flip, v), at = Math.round(r);
+        if (Math.abs(r) > NEAR0) e.flipAt = Math.abs(row11(K, st, d.town, MIN, d.flip, v)) <= NEAR0 ? `That is the limit for a ${fmt(MIN)} building. Put your own size in row 10, and try again.` : `With that number, row 11 is ${at < 0 ? 'minus ' : ''}${fmt(Math.abs(at))}. Move it until row 11 is between minus ${NEAR0} and ${NEAR0}.${d.flip === 'limit' && Math.abs(r) < 2600 ? ' Use two decimals, like 7.25.' : ''}`;
+        
+        else { const now = { planned: st.plan[d.town], people: st.people[d.town], limit: PER, open: open(K, st, d.town) }[d.flip], up = d.flip === 'planned' || d.flip === 'open'; if (left(K, st, d.town, size) > 2 * ROUND && (up ? v <= now : v >= now)) e.flipAt = `Today it's ${fmt(now)}, and your building fits. Go ${up ? 'higher' : 'lower'} than that, until row 11 is close to zero.`; }
+      }
+    } else if (d.town === 'none') {
+      if (!['k', 'n'].includes(d.near)) e.near = 'Pick a town.';
+      if (words(d.see).length < 15 || !/\s/.test(words(d.see)) || NOIDEA.test(d.see) || !CHECKABLE.test(d.see)) e.see = 'Name something Ray and Tess can check, like a number of people, a price or a plan.';
+      if (words(d.when).length < 3 || NOIDEA.test(d.when) || !TIME.test(d.when)) e.when = 'Say when, like in 6 months.';
+    }
+    if (words(d.place).length < 4 || NOIDEA.test(d.place)) e.place = 'Type the name of the storage place.';
+    if (!isFinite(num(d.price)) || num(d.price) < 20 || num(d.price) > 400) e.price = 'Type what it asks for a 10-by-10 room, like 100.';
+    if (!isFinite(miles) || miles < 0 || miles > 60) e.miles = 'Type the miles from town.';
+    if (build && !e.rent && !e.price && highRent(d)) {
+      const c = words(d.cmp), close = (c.match(/\d[\d,]*(\.\d+)?/g) || []).map(num).some((x) => x * 1.2 >= rent && x <= 400);
+      if (c.length < 8 || !/\p{L}{3}/u.test(c)) e.cmp = `$${fmt(rent)} is a lot more than $${fmt(num(d.price))}, your nearest price. Which place asks about $${fmt(rent)}? Type its name and its price.`; else if (!close) e.cmp = `No price in there is close to $${fmt(rent)}. Lower your rent, or name a place that asks about that much.`;
+    }
+    return { errors: e, ok: !Object.keys(e).length };
+  }
+  
+  function pick(K, d) { const q = K.questions[d.town]; let h = 7; for (const c of String(d.name).trim().toLowerCase()) h = (h * 31 + c.charCodeAt(0)) >>> 0; return q[h % q.length]; }
+  
+  function roomAfterQuestion(K, st, d, t) {
+    const f = pick(K, d).eff, lim = f.limit || PER, pl = f['planned.' + t], plan = pl === -1 ? 0 : st.plan[t] + (pl || 0);
+    return st.people[t] * lim - open(K, st, t) - (f['open.' + t] || 0) - plan;
+  }
+  
+  function lastCheck(K, st, d) {
+    if (d.last !== 'k' && d.last !== 'n') return { state: d.last === 'none' ? 'ok' : 'pick' };
+    const room = Math.round(roomAfterQuestion(K, st, d, d.last)), size = num(d.said), left = room - size;
+    return room < MIN ? { state: 'none', room } : !isFinite(size) ? { state: 'size', room } : size < MIN || size > MAX ? { state: 'range', room } : { state: left < 0 ? 'over' : 'ok', room, size, left };
+  }
+  
+  function reply(K, st, d) {
+    const n = String(d.name).trim(), T = TOWNS[d.last], what = { planned: 'the storage that is planned', open: 'the storage that is open', people: 'how many people live there', limit: 'the limit' }[d.flip], end = (s) => String(s).trim().replace(/[.!?]+$/, '');
+    if (d.last === 'none' && d.town === 'none') return ['Tess', `The bank's paper is back in its envelope, and we ate dinner at the table tonight. We still have every dollar from Dad's store. You told us what you'd need to see in ${TOWNS[d.near]}: ${end(d.see)}. And you told us when to look again: ${end(d.when)}. It's on the calendar. Thank you, ${n}.`];
+    if (d.last === 'none') return ['Ray', `The pen was in Tess's hand. Then we got to your last answer, and she put it down. You had a yes, you got a new fact, and you told us to stop. We still have every dollar from Dad's store. Thank you, ${n}.`];
+    if (roomAfterQuestion(K, st, d, d.last) < MIN) return ['Ray', `You told us to build in ${T}. Then we put your new number next to our smallest building, and the building is bigger. So the pen stays on the table for now. Look at row 11 on your copy again, and tell us what you see. Thank you, ${n}.`];
+    if (d.town === 'none') return ['Tess', `The bank's paper was back in its envelope. Then we heard your last answer, and Ray took it out again. You changed your mind, and your numbers show there's room for our building. We're calling the city of ${T} in the morning. Thank you, ${n}.`];
+    if (num(d.said) < num(d.size)) return ['Tess', `Ray read your report out loud at the kitchen table, and we played your recording twice. ${roomAfterQuestion(K, st, d, d.last) < num(d.size) ? `With your new number, ${fmt(num(d.size))} square feet is too big.` : 'You made the building smaller, so we have more room to spare.'} ${fmt(num(d.said))} fits, so that's the one we'll ask the bank about. The pen is out. Thank you, ${n}.`];
+    return ['Tess', `Ray read your report out loud at the kitchen table, and we played your recording twice. We asked you a hard one, you checked your numbers, and your answer held. The pen is out. We'll keep an eye on ${what}. Thank you, ${n}.`];
+  }
+  const api = { good, enter, gate, label, edge, sq, highRent, lastCheck, left, row11, reply, PER, MIN, MAX, RENT, M2, TOWNS, num, fmt, check, open, after, flips, decide, pick, roomAfterQuestion };
+  if (typeof module !== 'undefined') module.exports = api; root.SG = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+window.SGK=(function(a,p){a=Uint8Array.from(atob(a),c=>c.charCodeAt(0));p=Uint8Array.from(atob(p),c=>c.charCodeAt(0));return JSON.parse(new TextDecoder().decode(a.map((b,i)=>b^p[i%64])))})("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");
+
+(function (root) {
+  root.SGPIC = function (cv, st, K) {
+    const S = root.SG, x = cv.getContext('2d'), W = cv.width, H = cv.height, F = '"Avenir Next", "Segoe UI", Roboto, system-ui, sans-serif', d = st.d, cut = [], f = S.fmt, INK = '#22262b', DIM = '#5b6068';
+    const t = (s, X, Y, w, sz, c, al, max) => { s = String(s); x.textAlign = al || 'left'; x.fillStyle = c || INK; while (x.font = `${w} ${sz}px ${F}`, max && x.measureText(s).width > max && sz > 17) sz--; if (max && x.measureText(s).width > max) { cut.push(s); while (x.measureText(s + '…').width > max) s = s.slice(0, -1); s += '…'; } x.fillText(s, X, Y); };
+    const r = (X, Y, w, h, c, q) => { x.fillStyle = c; x.beginPath(); x.roundRect(X, Y, Math.max(0, w), h, q || 0); x.fill(); };
+    r(0, 0, W, H, '#ece8e1'); for (let i = 0; i < 6; i++) { r(0, i * 24, W, 24, i % 2 ? '#d9531e' : '#e8622a'); }
+    t('The Storage Gap', 48, 76, 800, 56, '#fff'); t(`${String(d.name).trim()} for Ray and Tess, Two Keys Storage`, 48, 118, 500, 27, '#fff', 'left', 900);
+    const size = S.num(d.size), b = d.town !== 'none', over = b ? -S.left(K, st, d.town, size) : 0, trial = over > 0, ans = trial ? `Doesn't fit: ${f(size)} square feet in ${S.TOWNS[d.town]}` : b ? `Build in ${S.TOWNS[d.town]}: ${f(size)} square feet` : "Don't build in Kerman or Newman";
+    r(48, 168, W - 96, 102, '#22262b', 10); t(ans, 76, 236, 800, 46, '#ffd23f', 'left', W - 152);
+    const X0 = 48, BW = W - 96, top = ['k', 'n'].map((q) => Math.max(st.people[q] * S.PER, S.open(K, st, q) + st.plan[q] + (d.town === q ? size : 0))), mx = Math.max(...top) * 1.04, w = (v) => v / mx * BW;
+    ['k', 'n'].forEach((q, i) => {
+      const Y = 328 + i * 200, o = S.open(K, st, q), p = st.plan[q], m = d.town === q ? size : 0, L = st.people[q] * S.PER, left = L - o - p - m;
+      t(S.TOWNS[q], X0, Y + 4, 800, 34); t(`${f(st.people[q])} people within 3 miles`, X0 + 190, Y + 3, 500, 24, DIM); t(left >= 0 ? `${f(left)} square feet left${m ? ' after our building' : ''}` : `${f(-left)} square feet too much`, W - 48, Y + 3, 700, 27, left >= 0 ? '#1d6f4a' : '#b3261e', 'right');
+      r(X0, Y + 44, BW, 70, '#fff', 6); let a = X0; [[o, '#4f7fb5', 'open today', '#fff'], [p, '#9dbbd9', 'planned', INK], [m, '#ffd23f', 'our building', INK]].forEach(([v, c, n, k]) => { if (!v) return; r(a, Y + 44, w(v), 70, c); const cutAt = w(L) - (a - X0), inside = cutAt > 0 && cutAt < w(v), lo = inside && cutAt < w(v) / 2 ? cutAt : 0, ww = inside ? Math.max(cutAt, w(v) - cutAt) : w(v), mid = a + lo + ww / 2; if (ww > 104) { t(f(v), mid, Y + 76, 700, 25, k, 'center', ww - 14); t(n, mid, Y + 102, 500, 20, k, 'center', ww - 14); } a += w(v); });
+      x.fillStyle = '#b3261e'; x.fillRect(X0 + w(L) - 3, Y + 30, 6, 98); const right = w(L) > BW * 0.62; t(`The most it should have: ${f(L)}`, X0 + w(L) + (right ? 3 : -3), Y + 152, 600, 21, '#b3261e', right ? 'right' : 'left');
+    });
+    const Y = 740, CH = 140, place = String(d.place || '').trim(); if (place) r(48, Y, 640, CH, '#fff', 10); r(712, Y, 640, CH, '#fff', 10);
+    
+    const two = (s, X, Y0, sz, max) => { x.font = `700 ${sz}px ${F}`; const w = s.split(/\s+/); let a = ''; while (w.length && x.measureText((a + ' ' + w[0]).trim()).width <= max) a = (a + ' ' + w.shift()).trim(); if (!a) a = w.shift(); t(a, X, Y0, 700, sz, INK, 'left', max); if (w.length) t(w.join(' '), X, Y0 + sz + 7, 700, sz, INK, 'left', max); };
+    const price = S.num(d.price), miles = S.num(d.miles);
+    if (place) { t('Nearest 10-by-10 room with a price', 72, Y + 36, 600, 21, DIM); t(place, 72, Y + 76, 700, 28, INK, 'left', 592); if (isFinite(price) && isFinite(miles)) t(`$${f(price)} a month, ${miles} miles away`, 72, Y + 114, 500, 24, INK, 'left', 592); }
+    if (trial) { t('Past the owners\' limit by', 736, Y + 36, 600, 21, DIM); t(`${f(over)} square feet`, 736, Y + 80, 700, 34, '#b3261e', 'left', 592); }
+    else if (b) { const FL = { planned: ['Planned storage', (v) => f(v) + ' square feet'], open: ['Storage open today', (v) => f(v) + ' square feet'], people: ['People within 3 miles', (v) => f(v)], limit: ["The owners' limit", (v) => v + ' square feet a person'] }[d.flip]; t(`Near the limit: ${FL[0].toLowerCase()}`, 736, Y + 36, 600, 21, DIM, 'left', 592); t(FL[1](S.num(d.flipAt)), 736, Y + 76, 700, 28, INK, 'left', 592); t(`At that number, ${S.edge(K, st, d).says}`, 736, Y + 114, 500, 22, INK, 'left', 592); }
+    else { t(`Look at ${S.TOWNS[d.near]} again if`, 736, Y + 34, 600, 21, DIM); two(String(d.see).trim(), 736, Y + 66, 23, 592); t(`Check again: ${String(d.when).trim()}`, 736, Y + 126, 500, 20, DIM, 'left', 592); }
+    const miss = S.good(st, 'practice') ? Math.abs(S.num(st.good.practice || st.raw.practice) - K.practice.real) : NaN;
+    t(`My size for the six blue roofs at StorMax: ${f(st.six)} square feet.${isFinite(miss) ? ` On my practice building, I was off by ${f(miss)}.` : ''}`, 48, 930, 700, 26, INK, 'left', W - 96);
+    t(`The red line is 8 square feet of storage for each person in town, about 8 large floor tiles.${b && !trial ? ` Our 10-by-10 rooms would rent for $${f(S.num(d.rent))} a month.` : ''}`, 48, 972, 500, 24, DIM, 'left', W - 96);
+    return cut;
+  };
+})(window);
+
+
+(function () {
+  const S = window.SG, K = window.SGK, KEY = 'two-keys-v1', $ = (q, r) => (r || document).querySelector(q), esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const blank = () => ({ tab: 1, raw: {}, good: {}, ok: {}, tries: {}, redo: {}, people: {}, places: {}, plan: {}, six: 0, drop: '', dropTry: '', d: {}, sent: false });
+  let st = blank(), armed = false, msgs = {};
+  try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && o.raw) st = Object.assign(blank(), o); for (const k in st.good) if (st.ok[k]) st.raw[k] = st.good[k]; } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+  const f = S.fmt, good = (id) => S.good(st, id), all = (...k) => k.every(good);
+  const link = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+  const TABS = [[1, 'Learn it'], [2, 'Three towns'], [3, 'Measure'], [4, "What's coming"], [5, 'Decide']];
+  const okMsg = (id) => S.check(id, id in st.good ? st.good[id] : st.raw[id], K, st, 0).msg;
+  const REDO = 'A number before this one changed. Work this one out again, then press Check.', PRESS = 'Press Check to use this number.';
+  const field = (id, label, hint, wide) => { const g = good(id), bad = g ? '' : msgs[id] || (st.redo[id] ? REDO : st.ok[id] ? PRESS : ''); return `<div class="tk-f${wide ? ' tk-wide' : ''}"><label for="i-${id}">${label}</label><div class="tk-in"><input id="i-${id}" data-f="${id}" inputmode="decimal" autocomplete="off" value="${esc(st.raw[id])}" class="${g ? 'is-ok' : ''}" placeholder="${hint || ''}"><button data-check="${id}">Check</button></div><p class="tk-msg ${g ? 'good' : bad ? 'bad' : ''}" role="status">${g ? '<b>Close enough.</b> ' + okMsg(id) : bad}</p></div>`; };
+  const bar = (name, parts, limit, max, note) => { const w = (v) => Math.max(0, Math.min(100, v / max * 100)); let x = 0; const seg = parts.map(([v, c, t]) => { const h = `<i class="${c}" style="left:${w(x)}%;width:${w(x + v) - w(x)}%" title="${t}: ${f(v)}"></i>`; x += v; return h; }).join(''); return `<div class="tk-bar"><h4>${name}</h4><div class="tk-track">${seg}<b class="tk-line" style="left:${w(limit)}%"></b></div><p>${note}</p></div>`; };
+  const legend = (y) => `<p class="tk-leg"><span class="open"></span>open today ${y > 1 ? '<span class="plan"></span>planned ' : ''}${y > 2 ? '<span class="mine"></span>your building ' : ''}<span class="lim"></span>8 square feet for each person</p>`;
+  const MAXB = 150000;
+  const townBar = (t, lv) => { const o = S.open(K, st, t), P = st.people[t], L = P * S.PER, p = [[o, 'open', 'Open today']]; if (lv > 1) p.push([st.plan[t], 'plan', 'Planned']); const left = L - o - (lv > 1 ? st.plan[t] : 0); return bar(S.TOWNS[t], p, L, MAXB, `${f(o)} open today${lv > 1 ? `, ${f(st.plan[t])} planned` : ''}. Room left: <b>${f(left)}</b> square feet.`); };
+  const need = (t) => `<div class="tk-need">${t}</div>`;
+  
+  const wall = (n) => { const g = S.gate(st, n); if (!g) return ''; const name = TABS[g.tab - 1][1], go = `<button data-tab="${g.tab}">Go to ${name}</button>`; return need(g.fresh ? `Finish ${name} first. ${go}` : `Go back to ${name} and check ${g.ids.length > 1 ? 'these' : 'this'} again: <b>${g.ids.map(S.label).join('; ')}</b>. The rest of your work is saved. ${go}`); };
+  const first = () => good('practice') ? '' : `<div class="tk-need tk-first">You haven't checked High Lake yet. It shows how close you measure. <button data-tab="1">Go to Learn it</button></div>`;
+
+  
+  const FLIP = { planned: (v) => `${v} square feet planned`, people: (v) => `${v} people`, limit: (v) => `a limit of ${v}`, open: (v) => `${v} square feet open` };
+  const back = (d) => { const b = d.town !== 'none', L = []; if (!d.place) return '';
+    L.push(`<b>The price.</b> ${esc(d.place)} asks $${f(S.num(d.price))} for a 10-by-10, ${S.num(d.miles)} miles away.${b ? ` Your rent is $${f(S.num(d.rent))}.${S.highRent(d) ? ` You compared it with: ${esc(d.cmp)}.` : ''}` : ''}`);
+    if (b) { const g = S.edge(K, st, d), v = d.flip === 'limit' ? String(S.num(d.flipAt)) : f(S.num(d.flipAt)); L.push(`<b>Near the limit.</b> At ${FLIP[d.flip](v)}, ${g.says}. Your building fits ${d.flip === 'planned' || d.flip === 'open' ? 'up' : 'down'} to ${g.at}.`); }
+    else L.push(`<b>What you'd need to see in ${S.TOWNS[d.near]}.</b> ${esc(d.see)}`, `<b>When you'd check.</b> ${esc(d.when)}`);
+    return `<div class="tk-back"><p>Read this back. Could Ray and Tess check every line?</p><ul class="tk-rules">${L.map((x) => `<li>${x}</li>`).join('')}</ul></div>`; };
+  
+  const lastBox = (d) => { const c = S.lastCheck(K, st, d), T = S.TOWNS[d.last], bad = (t) => `<p class="tk-msg bad" role="status">${t}</p>`;
+    const size = c.state === 'ok' && d.last === 'none' || c.state === 'none' ? '' : `<div class="tk-f"><label for="d-said">The size in your last answer, in square feet</label><div class="tk-in"><input id="d-said" data-said inputmode="decimal" autocomplete="off" value="${esc(d.saidRaw)}" placeholder="25,000 to 40,000"><button data-size>Check</button></div></div>`;
+    const say = { none: () => bad(`${T} has ${f(c.room)} square feet left. Even 25,000 is too big. Look at row 11 on your copy. Then change your last answer, record it again, and click the new answer here before you turn it in.`),
+      size: () => bad(d.saidRaw ? 'Type one number, like 25,000, and press Check.' : 'Type the size you said, and press Check.'), range: () => bad(`Ray and Tess build between ${f(S.MIN)} and ${f(S.MAX)} square feet.`),
+      over: () => bad(`${T} has ${f(c.room)} square feet left, so ${f(c.size)} is ${S.sq(-c.left)} too big. A building up to ${f(Math.min(S.MAX, c.room))} still fits. Pick a smaller size or change your answer. Record it again, and put the new size here before you turn it in.`),
+      ok: () => (d.last === 'none' ? '' : `<p class="tk-msg good" role="status"><b>It fits${c.left ? '' : ' exactly'}.</b> ${c.left ? `Row 11 is ${f(c.left)}, so that much is left over.` : 'Row 11 is zero, so nothing is left over.'}</p>`) + (d.done ? `<blockquote><b>${S.reply(K, st, d)[0]}:</b> ${esc(S.reply(K, st, d)[1])}</blockquote>` : '<div class="tk-fin"><p>Your recording says the same? Turn in your work with Submit Work, under the video. This button doesn\'t send anything.</p><p><button data-done>I turned it in. Show me the ending</button></p></div>') };
+    return size + say[c.state](); };
+
+  const V = {
+    1: () => `<section class="tk-card"><h2>Learn it: High Lake Self Storage</h2><p>3161 Tibbets Dr, Traverse City, Michigan. Two blue roofs. Draw both in Google Earth, add the square meters, multiply by 10.76, then by 0.9.</p>${field('practice', 'Size of High Lake, in square feet', 'like 5,200')}</section>
+<section class="tk-card tk-letter"><h2>From Ray and Tess</h2>
+<p>We're brother and sister. We sold our dad's hardware store this year, and we want to put that money into our own storage place. The bank will lend us another $2 million.</p>
+<p>We're looking at three small towns in California: <b>Kerman, Newman and Buellton</b>. We need you to tell us which one has room for our building. If none of them does, tell us that. If we pick a town that already has enough storage, half our rooms sit empty, and the bank takes the building and the store money with it.</p>
+<p>We have three rules.</p>
+<ol class="tk-rules"><li><b>8 square feet</b> of storage for each person in town, at most. That counts every storage place, and ours too.</li><li>We'll put up one building, <b>25,000 to 40,000 square feet</b>. A smaller one doesn't earn enough to pay somebody to run it.</li><li>A 10-by-10 room has to rent for <b>$90 a month or more</b>. Under $90 the rent can't pay the bank and the bills.</li></ol>
+<p class="tk-sign">Ray and Tess Marlow, Two Keys Storage</p></section>
+${good('practice') ? `<section class="tk-card"><h2>All of Traverse City</h2>${bar('Traverse City', [[14.5 * 29397, 'open', 'Open today']], 8 * 29397, 450000, '29,397 people live within 3 miles of City Hall. The city has about 14.5 square feet of storage for each person.')}${legend(1)}</section>` : ''}`,
+
+    2: () => `<section class="tk-card"><h2>Count three towns</h2><p>Start at each City Hall. People: right-click the building in Google Maps, copy the two numbers, and use a 3-mile circle. Storage places: search the map, skip the ads, and count the pins inside 3 miles.</p>
+<div class="tk-towns">${[['k', '850 S Madera Ave, Kerman, CA'], ['n', '938 Fresno St, Newman, CA'], ['b', '107 W Highway 246, Buellton, CA']].map(([t, a]) => `<div class="tk-town"><h3>${S.TOWNS[t]}</h3><p class="tk-addr">City Hall: ${a}</p>${field('people.' + t, 'People within 3 miles', 'like 9,500')}${field('places.' + t, 'Storage places', 'like 5')}${all('people.' + t, 'places.' + t) ? `<p class="tk-each"><b>${f(st.people[t] / st.places[t])}</b> people for each storage place</p>` : ''}</div>`).join('')}</div></section>
+<section class="tk-card"><h2>Which town is out?</h2>${['k', 'n', 'b'].every((t) => all('people.' + t, 'places.' + t)) ? `<p>Traverse City has about 2,700 people for each storage place, and that city has too much storage.</p><div class="tk-pick">${['k', 'n', 'b'].map((t) => `<button data-drop="${t}" class="${st.drop === t ? 'is-ok' : ''}">Drop ${S.TOWNS[t]}</button>`).join('')}</div>
+${st.drop ? `<blockquote><b>Tess:</b> I wanted Buellton. But ${f(st.people.b / st.places.b)} people for each storage place is fewer than Traverse City has. OK. We'll set it aside.</blockquote>` : st.dropTry ? `<p class="tk-msg bad">Ray asks: ${S.TOWNS[st.dropTry]} has ${f(st.people[st.dropTry] / st.places[st.dropTry])} people for each storage place. Is that the lowest of the three? Look at all of them again.</p>` : ''}` : need('Check the people and the storage places in all three towns first.')}</section>`,
+
+    3: () => wall(3) || `<section class="tk-card"><h2>Owen's notes</h2><p>Owen had this job before you. He measured almost everything in your last two towns. If a finished storage building shows in the picture, he counts it as open. A picture can't show how many rooms are rented.</p>
+<table class="tk-t"><tr><th>Storage place</th><th>Size, in square feet</th><th>How he got it</th></tr><tr><td>Newman Mini Storage, Newman</td><td>44,200</td><td>From the city's own numbers. The map also shows Newman Ace Storage, but it's one building beside the hardware store, with no rows of doors and no prices. He left it out.</td></tr><tr><td>Kerman Mini Storage, Kerman</td><td>41,000</td><td>Drew 8 roofs in Google Earth, took 10 percent off</td></tr><tr><td>StorMax of Kerman, the four gray buildings</td><td>17,500</td><td>Same way. One of them is partly an office and a home, so he counted only the storage</td></tr><tr class="tk-you"><td>StorMax of Kerman, the six blue roofs</td><td>yours</td><td>14750 W Whitesbridge Ave, Kerman</td></tr></table>
+<div class="tk-split"><svg viewBox="0 0 330 300" class="tk-map" role="img" aria-label="StorMax from above: four gray buildings on the left, six blue roofs on the right in two rows of three"><rect width="330" height="300" fill="#d9d2c6"/><g fill="#9b978f"><rect x="28" y="120" width="44" height="100"/><rect x="88" y="126" width="24" height="94"/><rect x="126" y="126" width="28" height="94"/><path d="M50 232h90v54H70v-20H50z"/></g><g fill="#4f7fb5">${[180, 224, 268].map((x, i) => `<rect x="${x}" y="16" width="${i === 2 ? 22 : 28}" height="126"/><rect x="${x}" y="156" width="${i === 2 ? 22 : 28}" height="126"/>`).join('')}</g><g fill="#fff" font-family="inherit" font-weight="700" font-size="17" text-anchor="middle">${[194, 238, 279].map((x, i) => `<text x="${x}" y="85">${i + 1}</text><text x="${x}" y="225">${i + 4}</text>`).join('')}</g></svg><div>${field('six', 'Size of the six blue roofs, in square feet', 'like 12,000', 1)}<p class="tk-small">Add the six areas, times 10.76, times 0.9.</p>${good('six') ? `<p class="tk-each">Your six roofs are <b>${Math.round(st.six / S.open(K, st, 'k') * 100)} percent</b> of all the storage open in Kerman.</p>` : ''}</div></div></section>
+<section class="tk-card"><h2>Today, in your Sheet</h2>${good('six') ? `<p>Storage open today: Kerman ${f(S.open(K, st, 'k'))}, which is Owen's 41,000 and 17,500 and your ${f(st.six)}. Newman ${f(K.open.n)}.</p><div class="tk-two">${field('per.k', 'Kerman: square feet for each person', 'like 6.5')}${field('per.n', 'Newman: square feet for each person', 'like 6.5')}${field('room.k', 'Kerman: room left today', 'like 9,000')}${field('room.n', 'Newman: room left today', 'like 9,000')}</div>${all('per.k', 'per.n', 'room.k', 'room.n') ? townBar('k', 1) + townBar('n', 1) + legend(1) : ''}` : need('Check your six roofs first.')}</section>`,
+
+    4: () => wall(4) || `<section class="tk-card"><h2>Planned, and not open yet</h2><p>Read both plans. Add up only the storage people can't rent yet, in square feet. Count every plan as if it gets built, even if you can't find out what the town said.</p><div class="tk-two">${field('plan.k', 'Kerman: planned storage', 'like 9,000')}${field('plan.n', 'Newman: planned storage', 'like 9,000')}</div>${all('plan.k', 'plan.n') ? `<h3>Now the room left before your building</h3><div class="tk-two">${field('after.k', 'Kerman: room left before our building', 'like 9,000')}${field('after.n', 'Newman: room left before our building', 'like 9,000')}</div>${all('after.k', 'after.n') ? townBar('k', 2) + townBar('n', 2) + legend(2) + `<blockquote><b>Owen:</b> In December 2025, Buellton said yes to one new storage place with ${f(K.buellton)} square feet. At 8 square feet a person, that whole town needs about ${f(st.people.b * 8)}. Good thing you took it off the list.</blockquote>` : ''}` : ''}</section>`,
+
+    5: () => wall(5) || (() => { const d = st.d, e = msgs.d || {}, er = (k) => `<p class="tk-msg bad" role="status">${e[k] || ''}</p>`, inp = (k, l, h, mode, max) => `<div class="tk-f${max ? ' tk-wide' : ''}"><label for="d-${k}">${l}</label><input id="d-${k}" data-d="${k}" autocomplete="off" ${mode ? 'inputmode="decimal"' : ''} ${max ? `maxlength="${max}"` : ''} value="${esc(d[k])}" placeholder="${h}">${er(k)}</div>`, b = d.town && d.town !== 'none', no = d.town === 'none', pick = (key, opts) => `<div class="tk-pick">${opts.map(([v, t]) => `<button data-set="${key}" data-v="${v}" class="${d[key] === v ? 'is-on' : ''}">${t}</button>`).join('')}</div>`, room = d.near && S.left(K, st, d.near, S.MIN);
+      return `<section class="tk-card"><h2>Your answer</h2><p>More than one answer can be right. Ray and Tess want to see your reasons.</p>${pick('town', [['k', 'Build in Kerman'], ['n', 'Build in Newman'], ['none', "Don't build"]])}${er('town')}
+<div class="tk-two">${inp('name', 'Your first name', 'like Sam')}${b ? inp('size', 'Size of the building, in square feet', '25,000 to 40,000', 1) + inp('rent', 'Your rent for a 10-by-10 room, a month', '90 or more', 1) : ''}</div>
+<h3>The nearest 10-by-10 room with a price</h3><p class="tk-small">In the town you picked. Walking away? In the town that came closest to a yes.</p><div class="tk-three">${inp('place', 'Storage place', 'its name')}${inp('price', 'Its price for a month', 'like 100', 1)}${inp('miles', 'Miles from town', 'like 5', 1)}</div>
+${b && (e.cmp || (d.cmp && S.highRent(d))) ? inp('cmp', 'The price behind your rent', 'a place, and what it asks for a 10-by-10', 0, 80) : ''}
+${b ? `<h3>The number that could stop you</h3><p>On the copy of your Gap tab, put your own size in row 10. Change one number at a time until row 11 is close to zero, between minus 500 and 500. That is near the limit. A little further, and your building doesn't fit. Then type the one that worries you most.</p><div class="tk-two"><div class="tk-f"><label for="d-flip">Which number?</label><select id="d-flip" data-d="flip"><option value="">Pick one</option>${[['planned', 'Planned storage'], ['people', 'People within 3 miles'], ['limit', "The owners' limit, 8 square feet for each person"]].map(([v, t]) => `<option value="${v}" ${d.flip === v ? 'selected' : ''}>${t}</option>`).join('')}</select>${er('flip')}</div>${inp('flipAt', 'Near the limit: it gets to', 'from your Sheet', 1)}</div>` : ''}
+${no ? `<h3>What would make you look again?</h3><p>Which town came closest to a yes? It can be the room or the rent. You decide.</p>${pick('near', [['k', 'Kerman'], ['n', 'Newman']])}${er('near')}${d.near ? `<p class="tk-each">${room >= 0 ? `Their smallest building, 25,000 square feet, fits in ${S.TOWNS[d.near]} with ${f(room)} to spare. So room isn't what stopped you. Say what did, and what you'd need to see.` : `Their smallest building, 25,000 square feet, is ${f(-room)} too big for ${S.TOWNS[d.near]}. Say which number would have to change, and to what.`}</p>` : ''}${inp('see', `I'd look at ${d.near ? S.TOWNS[d.near] : 'this town'} again if…`, d.near && room < 0 ? 'like: the town grows to 20,000 people' : 'like: three places near town ask $95 or more', 0, 80)}${inp('when', "I'd check again", 'like: in 6 months', 0, 30)}` : ''}
+<p><button class="tk-big" data-send>Make my gap picture</button></p></section>
+${st.sent ? `<section class="tk-card"><h2>${st.sent === 'trial' ? "This one doesn't fit" : 'Your gap picture'}</h2>${st.sent === 'trial' ? `<p class="tk-msg bad">Your building goes ${f(-S.left(K, st, d.town, S.num(d.size)))} square feet past the owners' limit in ${S.TOWNS[d.town]}, so it can't be your answer. Make it smaller, look at the other town, or pick Don't build. You can save this picture to compare, but don't turn it in.</p>` : '<p>Put this at the top of your page for Ray and Tess.</p>'}${st.sent === 'trial' ? '' : back(d)}<canvas id="pic" width="1400" height="1010"></canvas><p class="tk-row"><button data-save>Save the picture</button> <button data-copy>Copy the picture</button> <span class="tk-msg good" id="picmsg" role="status"></span></p></section>
+${st.sent === 'trial' ? '' : `<section class="tk-card tk-q"><h2>One question from Ray and Tess</h2>${d.asked ? `<p class="tk-ask">${esc(S.pick(K, d).q)}</p><p>Answer as if it's true. First ask yourself: <b>did I already count this?</b></p><ul class="tk-rules"><li>Row 3, open today, came from Owen's notes and your roofs. Row 8, planned, came from the two plans you read.</li><li><b>It's in there?</b> Leave the numbers alone. Show the row, and say why the room left stays the same.</li><li><b>It's new?</b> Change only that, on the copy of your Gap tab. The owners' limit is row 5 for both towns, so change both.</li></ul><p>How to change a box:</p><ul class="tk-rules"><li>It starts with an equals sign? Double-click it, click at the very end, and add to it, like +5000. Keep everything that's already there.</li><li>It's just a number? Type the new total over it.</li><li>Look at row 9. Did it move the way you expected?</li></ul><p>Then say how much room is left (row 9), and if a building still fits (row 11). Row 10 needs a size in it: yours, or 25,000 if you said don't build. Last, say what Ray and Tess should do now. You don't have to change your report.</p>
+<h3>After you've recorded it: what was your last answer?</h3><p class="tk-small">It can be different from your report. A new fact can change a good answer.</p>${pick('last', [['k', 'Build in Kerman'], ['n', 'Build in Newman'], ['none', "Don't build"]])}
+${d.last ? `<p><b>Check your numbers.</b> ${Object.keys(S.pick(K, d).eff).length ? 'With the new fact in' : 'This one was in row 8 already, so nothing moves'}: ${['k', 'n'].map((t) => { const r = S.roomAfterQuestion(K, st, d, t); return `${S.TOWNS[t]} has ${f(r)} square feet left before a building`; }).join(', and ')}. Is yours off by more than 500? Or does a building fit on your copy and not here? Fix your copy, and record it again.</p>` + lastBox(d) : ''}` : `<p>Start your recording first. You see the question for the first time while you record.</p><p><button class="tk-big" data-ask>Show me the question</button></p>`}</section>`}` : ''}`; })()
+  };
+
+  function draw() {
+    const app = $('#app');
+    app.innerHTML = `<header class="tk-head"><div class="tk-logo"><svg viewBox="0 0 64 40" aria-hidden="true"><g fill="none" stroke="#ffd23f" stroke-width="5"><circle cx="13" cy="12" r="8"/><path d="M21 12h34M45 12v9M54 12v9"/><circle cx="13" cy="30" r="6"/><path d="M19 30h26M37 30v7"/></g></svg><span>Two Keys Storage</span></div><nav>${TABS.map(([n, t]) => `<button data-tab="${n}" class="${st.tab === n ? 'is-on' : ''}"><i>${n}</i>${t}</button>`).join('')}</nav></header><main>${st.tab > 1 ? first() : ''}${V[st.tab]()}</main><footer>Your work is saved in this browser. Use the same computer for every mission. <button data-reset>${armed ? 'Click again to erase everything' : 'Start over'}</button></footer>`;
+    if (st.tab === 5 && st.sent && $('#pic')) window.SGPIC($('#pic'), st, K);
+  }
+  const doCheck = (id) => {
+    const el = document.getElementById('i-' + id), r = S.enter(K, st, id, el.value); msgs[id] = r.msg;
+    save(); draw(); const n = document.getElementById('i-' + id); if (n && !r.ok) n.focus();
+  };
+  document.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button'); if (!b) return; const D = b.dataset;
+    if (!('reset' in D) && armed) armed = false;
+    if (D.tab) { st.tab = +D.tab; msgs = {}; save(); draw(); window.scrollTo(0, 0); }
+    else if (D.check) doCheck(D.check);
+    else if (D.drop) { if (D.drop === K.drop) { st.drop = D.drop; st.dropTry = ''; } else { st.dropTry = D.drop; } save(); draw(); }
+    else if (D.set) { const y = scrollY; st.d[D.set] = D.v; st.d.done = false; if (D.set === 'last') { const same = D.v === st.d.town; st.d.said = st.d.saidRaw = same ? st.d.size : ''; } if (D.set === 'town') { st.sent = false; st.d.asked = false; st.d.last = ''; msgs.d = {}; } else if (D.set === 'near') { st.sent = false; msgs.d = {}; } save(); draw(); scrollTo(0, y); }
+    else if ('send' in D) { const r = S.decide(K, st, st.d); msgs.d = r.errors; st.sent = r.trial ? 'trial' : r.ok; save(); draw(); const t = r.ok ? $('#pic') : $('.tk-msg.bad:not(:empty)'); if (t) t.scrollIntoView({ block: 'center' }); }
+    else if ('ask' in D) { st.d.asked = true; save(); draw(); $('.tk-q').scrollIntoView({ block: 'center' }); }
+    else if ('size' in D) { const y = scrollY; st.d.said = st.d.saidRaw = $('#d-said').value; st.d.done = false; save(); draw(); scrollTo(0, y); }
+    else if ('done' in D) { st.d.done = true; save(); draw(); $('.tk-q').scrollIntoView({ block: 'center' }); }
+    else if ('save' in D) { const c = $('#pic'), a = document.createElement('a'); a.download = String(st.d.name).trim().toLowerCase().replace(/[^\p{L}]+/gu, '_') + (st.sent === 'trial' ? '_does_not_fit.png' : '_storage_gap.png'); a.href = c.toDataURL('image/png'); document.body.appendChild(a); a.click(); a.remove(); $('#picmsg').textContent = 'Saved to your Downloads folder.'; }
+    else if ('copy' in D) { $('#pic').toBlob((bl) => { const no = () => { $('#picmsg').textContent = 'Copy is blocked in this browser. Use Save the picture.'; }; try { navigator.clipboard.write([new ClipboardItem({ 'image/png': bl })]).then(() => { $('#picmsg').textContent = 'Copied. Click in your Doc and paste.'; }, no); } catch (e) { no(); } }); }
+    else if ('reset' in D) { if (armed) { armed = false; st = blank(); msgs = {}; save(); } else armed = true; draw(); }
+  });
+  document.addEventListener('input', (ev) => { const D = ev.target.dataset; if (D.f) { st.raw[D.f] = ev.target.value; save(); if (st.ok[D.f]) { const same = ev.target.value === st.good[D.f], m = ev.target.closest('.tk-f').querySelector('.tk-msg'); ev.target.classList.toggle('is-ok', same); m.className = 'tk-msg' + (same ? ' good' : ' bad'); m.innerHTML = same ? '<b>Close enough.</b> ' + okMsg(D.f) : PRESS; } }
+    else if ('said' in D) { st.d.saidRaw = ev.target.value; st.d.said = ''; st.d.done = false; save(); const q = ev.target.closest('.tk-q'); q.querySelectorAll('.tk-fin, blockquote').forEach((x) => x.remove()); const m = ev.target.closest('.tk-f').nextElementSibling; if (m) { m.className = 'tk-msg bad'; m.textContent = 'Press Check to use this size.'; } } else if (D.d) { st.d[D.d] = ev.target.value; st.d.done = false; if (st.sent) { st.sent = false; document.querySelectorAll('main section ~ section').forEach((x) => x.remove()); } save(); } });
+  document.addEventListener('keydown', (ev) => { if (ev.key !== 'Enter') return; if (ev.target.dataset.f) doCheck(ev.target.dataset.f); else if ('said' in ev.target.dataset) $('[data-size]').click(); });
+  draw();
+})();
+</script></body></html>
